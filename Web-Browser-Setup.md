@@ -1,0 +1,15 @@
+# Firefox
+
+## Custom Search Engines
+To enable manual entry of custom search engines, open enter `about:config` in the URL bar, and then search for the `browser.urlbar.update2.engineAliasRefresh` setting.  By default, this setting will not exist, so click the `+` "Plus" button to add it.
+
+By default, the Google search results page includes a variety of "extra" information such as promoted search results, suggested YouTube videos, and (as of Spring 2024) AI-generated summaries.  Thankfully, the Google "Web Search" results are most similar to the old-school search I prefer.  
+
+To make a custom search engine for Google Web, open Firefox settings, then click the "Search" panel on the left.  In the `"Search Shortcuts"` section:
+1. click the `Add` button
+2. enter a name for the search engine (e.g. "Google Web") 
+3. enter this URL for the `Engine URL` value:
+```
+https://www.google.com/search?q=%s&udm=14
+```
+4. enter an `Alias` value (e.g. "@gg" or "gg")
