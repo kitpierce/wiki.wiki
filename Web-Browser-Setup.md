@@ -13,3 +13,4 @@ To make a custom search engine for Google Web, open Firefox settings, then click
 https://www.google.com/search?q=%s&udm=14
 ```
 4. enter an `Alias` value (e.g. "@gg" or "gg")
+5. click the `Add Engine` button
