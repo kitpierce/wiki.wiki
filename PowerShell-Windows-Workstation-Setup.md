@@ -4,6 +4,7 @@ To set Windows to display the labels for an application unless the taskbar is fu
 * 2 - Always
 
 If this value is not set, the default behavior of '0' is applied.
-
-> Set-ItemProperty -Path HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced -Name TaskbarGlomLevel -Value 1
-> Stop-Process -Name "Explorer"
+```
+Set-ItemProperty -Path HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced -Name TaskbarGlomLevel -Value 1
+Stop-Process -Name "Explorer"
+```
