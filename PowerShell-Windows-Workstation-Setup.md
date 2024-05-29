@@ -1,7 +1,7 @@
 # Registry Updates
 
 ## Taskbar Labels & Grouping
-To set Windows to display the labels for an application unless the taskbar is full, set the 'TaskbarGlomLevel' registry property.  Acceptable values for this item are:
+To set Windows to display the labels for an application unless the taskbar is full, set the `TaskbarGlomLevel` registry property.  Acceptable values for this item are:
 * 0 - Never
 * 1 - Only When Full
 * 2 - Always
