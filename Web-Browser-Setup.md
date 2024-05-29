@@ -27,8 +27,8 @@ To access the custom search engine, simply type in the URL bar your `Alias` for 
 ```
 @gg sports news
 ```
-You can also make any search engine, including the custom `Google Web` engine shown above, your default search engine used when typing a non-URL string in Firefox's URL bar.  
-
-Simply open Firefox's search settings (`about:preferences#search` in the URL bar or navigating to `Settings > Search`)
+You can also make any search engine, including the custom `Google Web` engine shown above, your default search engine used when typing a non-URL string in Firefox's URL bar.
+1. open Firefox's search settings (`about:preferences#search` in the URL bar or navigating to `Settings > Search`)
+2. in `Default Search Engine` pull-down menu, select the desired search engine
 
 ![Setting Default Search Engine](images/firefox_search02.jpg)
